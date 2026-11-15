@@ -1,1 +1,18 @@
-Welcome to the holdout wiki!
+<!-- Generated from handbuch/ by scripts/build-wiki.py. Do not edit in the wiki. -->
+
+# Holdout handbook
+
+Holdout is a mobile-first web app that helps families build and keep an emergency food and water supply, and eat it before it expires. It runs on your home network: one installation serves one household, without accounts or sign-in.
+
+> This handbook is the source of the project wiki. Edit the files in `handbuch/` and rebuild the wiki with `scripts/build-wiki.py`; never edit the wiki by hand.
+
+## Pages
+
+- [Installation](Installation): run Holdout at home with Docker and Portainer, HTTPS, emergency power, backups
+- [Family](Family): household setup, "Who are you?", managing people
+- [Design](Design): colours and contrast rules
+- [Development](Development): local setup, tests, conventions, documentation workflow
+
+## Status
+
+Version 0.1 is in progress. Available so far: household setup and the family list. Stock tracking, barcode scanning, the dashboard, the shopping list, the printout and offline use on phones follow.
