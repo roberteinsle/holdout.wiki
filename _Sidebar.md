@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Household](Household)
 - [Categories](Categories)
+- [Products](Products)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
