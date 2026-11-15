@@ -2,6 +2,7 @@
 
 - [Holdout handbook](Home)
 - [Installation](Installation)
+- [Household](Household)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
