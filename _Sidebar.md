@@ -3,6 +3,7 @@
 - [Holdout handbook](Home)
 - [Installation](Installation)
 - [Household](Household)
+- [Categories](Categories)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
