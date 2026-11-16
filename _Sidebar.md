@@ -14,6 +14,7 @@
 - [Offline copy](Offline)
 - [Locations](Locations)
 - [History](History)
+- [Equipment](Equipment)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
