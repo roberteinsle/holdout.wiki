@@ -8,6 +8,7 @@
 - [Products](Products)
 - [Batches](Batches)
 - [Locations](Locations)
+- [History](History)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
