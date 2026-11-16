@@ -10,6 +10,7 @@
 - [Shopping list](Shopping-list)
 - [Batches](Batches)
 - [Printout](Printout)
+- [Offline copy](Offline)
 - [Locations](Locations)
 - [History](History)
 - [Family](Family)

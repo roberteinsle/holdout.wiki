@@ -17,6 +17,7 @@ Holdout is a mobile-first web app that helps families build and keep an emergenc
 - [Shopping list](Shopping-list): what is still missing to reach the target, to share or copy
 - [Batches](Batches): how many packages you have and when they expire
 - [Printout](Printout): the paper emergency copy for a power or network outage
+- [Offline copy](Offline): the copy of the supply every phone keeps for when the server is unreachable
 - [Locations](Locations): where the supply is kept
 - [History](History): taking packages out, and who changed what
 - [Family](Family): household setup, "Who are you?", managing people
@@ -25,4 +26,4 @@ Holdout is a mobile-first web app that helps families build and keep an emergenc
 
 ## Status
 
-Version 0.1 is in progress. Available so far: household setup, household size and target days with the resulting target amounts per category, products with barcode lookup and camera scanning, batches with best-before dates, storage locations, taking packages out with a history of who did what, the stock compared with the targets, the dashboard, the shopping list, the printout (paper emergency copy), and the family list. Offline use on phones follows.
+Version 0.1 is in progress. Available so far: household setup, household size and target days with the resulting target amounts per category, products with barcode lookup and camera scanning, batches with best-before dates, storage locations, taking packages out with a history of who did what, the stock compared with the targets, the dashboard, the shopping list, the printout (paper emergency copy), the offline copy on phones, and the family list.
