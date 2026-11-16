@@ -1,6 +1,7 @@
 <!-- Generated from handbuch/ by scripts/build-wiki.py. Do not edit in the wiki. -->
 
 - [Holdout handbook](Home)
+- [Dashboard](Dashboard)
 - [Installation](Installation)
 - [Household](Household)
 - [Categories](Categories)
