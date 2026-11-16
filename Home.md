@@ -11,6 +11,7 @@ Holdout is a mobile-first web app that helps families build and keep an emergenc
 - [Installation](Installation): run Holdout at home with Docker and Portainer, HTTPS, emergency power, backups
 - [Household](Household): household size, target days, "eat soon" window, language
 - [Categories](Categories): food and water categories and the daily need per person (BLE values)
+- [Scanning](Scanning): scan a barcode with the phone camera to add a batch or a new product
 - [Products](Products): the products in your supply, with category and package size
 - [Batches](Batches): how many packages you have and when they expire
 - [Family](Family): household setup, "Who are you?", managing people

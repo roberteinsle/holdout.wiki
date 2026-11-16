@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Household](Household)
 - [Categories](Categories)
+- [Scanning](Scanning)
 - [Products](Products)
 - [Batches](Batches)
 - [Family](Family)
