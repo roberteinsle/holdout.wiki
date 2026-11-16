@@ -5,6 +5,7 @@
 - [Household](Household)
 - [Categories](Categories)
 - [Products](Products)
+- [Batches](Batches)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
