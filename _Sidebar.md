@@ -7,6 +7,7 @@
 - [Categories](Categories)
 - [Scanning](Scanning)
 - [Products](Products)
+- [Shopping list](Shopping-list)
 - [Batches](Batches)
 - [Locations](Locations)
 - [History](History)
