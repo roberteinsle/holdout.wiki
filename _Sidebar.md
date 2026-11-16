@@ -7,6 +7,7 @@
 - [Scanning](Scanning)
 - [Products](Products)
 - [Batches](Batches)
+- [Locations](Locations)
 - [Family](Family)
 - [Design](Design)
 - [Development](Development)
