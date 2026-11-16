@@ -3,6 +3,7 @@
 - [Holdout handbook](Home)
 - [Dashboard](Dashboard)
 - [Installation](Installation)
+- [Sign-in and security](Sign-in-and-security)
 - [Household](Household)
 - [Categories](Categories)
 - [Scanning](Scanning)
