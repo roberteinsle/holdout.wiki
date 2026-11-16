@@ -9,6 +9,7 @@
 - [Products](Products)
 - [Shopping list](Shopping-list)
 - [Batches](Batches)
+- [Printout](Printout)
 - [Locations](Locations)
 - [History](History)
 - [Family](Family)
